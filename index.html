@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Letícia Soares | Fisioterapia</title>
+  <meta name="description" content="Portfólio acadêmico e trajetória em Fisioterapia de Letícia Soares — projetos acadêmicos, formação complementar e trabalhos voluntários." />
+
+  <!-- Ícones minimalistas (Phosphor Icons) -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Folha de estilo principal do projeto -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Cabeçalho / Navegação Minimalista -->
+  <header class="header" id="topo">
+    <div class="container header__container">
+      <a href="#topo" class="header__logo">
+        Letícia <span>Soares</span>
+      </a>
+
+      <nav class="nav" id="nav-menu" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#formacao" class="nav__link">Formação & Projetos</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre & Trajetória</a></li>
+          <li><a href="#contato" class="nav__link nav__link--cta">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button class="header__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <i class="ph ph-list"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content" data-animate="fade-up">
+          <span class="badge">Fisioterapia • 8º Semestre</span>
+          <h1 class="hero__title">Letícia Oliveira Soares</h1>
+          <p class="hero__subtitle">
+            Reabilitação humanizada, ciência em movimento e cuidado atento em cada etapa do desenvolvimento humano.
+          </p>
+          <div class="hero__actions">
+            <a href="#formacao" class="btn btn--primary">
+              Conhecer Trajetória
+              <i class="ph ph-arrow-down-right"></i>
+            </a>
+            <a href="#contato" class="btn btn--ghost">Entrar em Contato</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-animate="fade-left">
+          <div class="hero__image-wrapper">
+            <img 
+              src="assets/img/leticia-hero.jpg" 
+              alt="Retrato de Letícia Soares, estudante de Fisioterapia" 
+              class="hero__image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FORMAÇÃO, CURSOS E PROJETOS ACADÊMICOS (CARROSSEL EXPANSÍVEL) -->
+    <section class="section section--soft" id="formacao">
+      <div class="container">
+        <div class="section__header" data-animate="fade-up">
+          <span class="section__tag">Base Acadêmica & Científica</span>
+          <h2 class="section__title">Formação, Cursos & Projetos</h2>
+          <p class="section__description">
+            Toque em qualquer card abaixo para expandir, ver mais detalhes e visualizar os registros de cada etapa.
+          </p>
+        </div>
+
+        <!-- Estrutura do Carrossel -->
+        <div class="carousel" data-animate="fade-up">
+          <div class="carousel__controls">
+            <button class="carousel__btn" id="carousel-prev" aria-label="Anterior">
+              <i class="ph ph-caret-left"></i>
+            </button>
+            <button class="carousel__btn" id="carousel-next" aria-label="Próximo">
+              <i class="ph ph-caret-right"></i>
+            </button>
+          </div>
+
+          <div class="carousel__track" id="academic-carousel">
+            
+            <!-- Card 1: Graduação -->
+            <article class="academic-card" data-expandable tabindex="0" role="button" aria-expanded="false">
+              <div class="academic-card__thumb">
+                <img src="assets/img/formacao-fisio.jpg" alt="Graduação em Fisioterapia" />
+                <span class="academic-card__badge">Graduação</span>
+              </div>
+              <div class="academic-card__body">
+                <h3 class="academic-card__title">Bacharelado em Fisioterapia</h3>
+                <p class="academic-card__meta">8º Semestre em andamento</p>
+                <p class="academic-card__text">
+                  Vivência clínica e ambulatorial com foco na avaliação funcional, prevenção de agravos e reabilitação integral.
+                </p>
+
+                <!-- Conteúdo Extra (Abre ao clicar no card) -->
+                <div class="card-expand">
+                  <div class="card-expand__inner">
+                    <p class="card-expand__details">
+                      Durante os estágios supervisionados e aulas práticas, desenvolvi raciocínio clínico voltado ao atendimento ortopédico, neurológico, respiratório e pediátrico, priorizando sempre a escuta ativa e a evolução funcional de cada paciente.
+                    </p>
+                    <img 
+                      src="assets/img/formacao-fisio-detalhe.jpg" 
+                      alt="Prática clínica na faculdade de Fisioterapia" 
+                      class="card-expand__image" 
+                    />
+                  </div>
+                </div>
+
+                <span class="card-trigger">
+                  <span class="card-trigger__text">Ver mais detalhes</span>
+                  <i class="ph ph-plus-circle"></i>
+                </span>
+              </div>
+            </article>
+
+            <!-- Card 2: Shantala -->
+            <article class="academic-card" data-expandable tabindex="0" role="button" aria-expanded="false">
+              <div class="academic-card__thumb">
+                <img src="assets/img/curso-shantala.jpg" alt="Curso de Shantala e Cuidado Infantil" />
+                <span class="academic-card__badge">Capacitação</span>
+              </div>
+              <div class="academic-card__body">
+                <h3 class="academic-card__title">Shantala & Cuidado Infantil</h3>
+                <p class="academic-card__meta">Certificação Extracurricular</p>
+                <p class="academic-card__text">
+                  Aplicação de técnicas de massagem infantil voltadas ao vínculo afetivo, estímulo sensório-motor e bem-estar do bebê.
+                </p>
+
+                <!-- Conteúdo Extra (Abre ao clicar no card) -->
+                <div class="card-expand">
+                  <div class="card-expand__inner">
+                    <p class="card-expand__details">
+                      A formação aprofundou o manejo delicado com recém-nascidos e lactentes, auxiliando no alívio de cólicas, melhora da qualidade do sono, regulação tônica e orientação prática para pais e cuidadores.
+                    </p>
+                    <img 
+                      src="assets/img/curso-shantala-detalhe.jpg" 
+                      alt="Demonstração prática do curso de Shantala" 
+                      class="card-expand__image" 
+                    />
+                  </div>
+                </div>
+
+                <span class="card-trigger">
+                  <span class="card-trigger__text">Ver mais detalhes</span>
+                  <i class="ph ph-plus-circle"></i>
+                </span>
+              </div>
+            </article>
+
+            <!-- Card 3: Projetos Acadêmicos -->
+            <article class="academic-card" data-expandable tabindex="0" role="button" aria-expanded="false">
+              <div class="academic-card__thumb">
+                <img src="assets/img/projetos-academicos.jpg" alt="Projetos Acadêmicos de Fisioterapia" />
+                <span class="academic-card__badge">Projetos</span>
+              </div>
+              <div class="academic-card__body">
+                <h3 class="academic-card__title">Pesquisa & Prática Supervisionada</h3>
+                <p class="academic-card__meta">Produção Universitária</p>
+                <p class="academic-card__text">
+                  Desenvolvimento de estudos de caso, protocolos de intervenção e ações de promoção à saúde no ambiente acadêmico.
+                </p>
+
+                <!-- Conteúdo Extra (Abre ao clicar no card) -->
+                <div class="card-expand">
+                  <div class="card-expand__inner">
+                    <p class="card-expand__details">
+                      Elaboração de trabalhos integrados em grupo, apresentações em mostras acadêmicas e aplicação de testes funcionais baseados nas diretrizes científicas mais recentes da fisioterapia.
+                    </p>
+                    <img 
+                      src="assets/img/projetos-academicos-detalhe.jpg" 
+                      alt="Apresentação de projeto acadêmico na faculdade" 
+                      class="card-expand__image" 
+                    />
+                  </div>
+                </div>
+
+                <span class="card-trigger">
+                  <span class="card-trigger__text">Ver mais detalhes</span>
+                  <i class="ph ph-plus-circle"></i>
+                </span>
+              </div>
+            </article>
+
+            <!-- Card 4: Congressos & Simpósios -->
+            <article class="academic-card" data-expandable tabindex="0" role="button" aria-expanded="false">
+              <div class="academic-card__thumb">
+                <img src="assets/img/congresso.jpg" alt="Participação em Congresso de Fisioterapia" />
+                <span class="academic-card__badge">Eventos</span>
+              </div>
+              <div class="academic-card__body">
+                <h3 class="academic-card__title">Congressos & Atualização</h3>
+                <p class="academic-card__meta">Imersão Científica</p>
+                <p class="academic-card__text">
+                  Participação em palestras, workshops e mesas-redondas ao lado de profissionais de referência na área.
+                </p>
+
+                <!-- Conteúdo Extra (Abre ao clicar no card) -->
+                <div class="card-expand">
+                  <div class="card-expand__inner">
+                    <p class="card-expand__details">
+                      Contato direto com novas tecnologias de reabilitação, discussões clínicas multidisciplinares e atualização constante para oferecer um atendimento seguro e moderno.
+                    </p>
+                    <img 
+                      src="assets/img/congresso-detalhe.jpg" 
+                      alt="Registro em congresso científico de Fisioterapia" 
+                      class="card-expand__image" 
+                    />
+                  </div>
+                </div>
+
+                <span class="card-trigger">
+                  <span class="card-trigger__text">Ver mais detalhes</span>
+                  <i class="ph ph-plus-circle"></i>
+                </span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SOBRE MIM + TRAJETÓRIA (VOLUNTARIADO EM ZIGUE-ZAGUE EXPANSÍVEL) -->
+    <section class="section" id="sobre">
+      <div class="container">
+        
+        <!-- Bloco Sobre Mim -->
+        <div class="about" data-animate="fade-up">
+          <div class="about__media">
+            <img 
+              src="assets/img/leticia-sobre.jpg" 
+              alt="Letícia Soares durante atividade prática de fisioterapia" 
+              class="about__image"
+            />
+          </div>
+          <div class="about__content">
+            <span class="section__tag">Perfil Profissional</span>
+            <h2 class="section__title">Sobre Mim</h2>
+            <p class="about__text">
+              Acredito que a Fisioterapia vai muito além da reabilitação física: trata-se de devolver autonomia, escutar histórias e acolher cada pessoa em sua singularidade.
+            </p>
+            <p class="about__text">
+              Ao longo da minha caminhada, busquei unir o conhecimento técnico da faculdade com o serviço voluntário, dedicando meu tempo a projetos sociais, cuidado infantil e apoio comunitário que refletem quem eu sou dentro e fora da profissão.
+            </p>
+          </div>
+        </div>
+
+        <!-- Subtítulo da Linha do Tempo / Trajetória -->
+        <div class="trajectory-header" data-animate="fade-up">
+          <span class="section__tag">Amor em Ação</span>
+          <h3 class="trajectory-header__title">Trabalhos Voluntários & Impacto Social</h3>
+          <p class="trajectory-header__subtitle">
+            Clique sobre cada card para expandir a experiência e visualizar mais fotos.
+          </p>
+        </div>
+
+        <!-- Cards Empilhados em Zigue-Zague (Esquerda / Direita) -->
+        <div class="timeline-zigzag">
+
+          <!-- Voluntariado 1: Esquerda (Missão Livres) -->
+          <article class="timeline-card timeline-card--left" data-animate="fade-right" data-expandable tabindex="0" role="button" aria-expanded="false">
+            <div class="timeline-card__main">
+              <div class="timeline-card__avatar">
+                <img 
+                  src="assets/img/missao.jpg" 
+                  alt="Atuação voluntária na Missão Livres" 
+                />
+              </div>
+              <div class="timeline-card__body">
+                <span class="timeline-card__tag">Ação Social</span>
+                <h4 class="timeline-card__title">Missão Livres</h4>
+                <p class="timeline-card__text">
+                  Participação ativa em ação voluntária levando acolhimento, escuta, orientações de saúde e cuidado humanizado para pessoas em situação de vulnerabilidade.
+                </p>
+                <span class="card-trigger">
+                  <span class="card-trigger__text">Ver mais detalhes</span>
+                  <i class="ph ph-plus-circle"></i>
+                </span>
+              </div>
+            </div>
+
+            <!-- Conteúdo Extra (Abre ao clicar no card) -->
+            <div class="card-expand">
+              <div class="card-expand__inner">
+                <p class="card-expand__details">
+                  Na Missão Livres, pude vivenciar na prática o impacto de um atendimento próximo e empático. Realizamos triagens, orientações posturais e momentos de atenção individualizada, reafirmando o propósito de servir ao próximo com excelência e sensibilidade.
+                </p>
+                <img 
+                  src="assets/img/missao-livres-detalhe.jpg" 
+                  alt="Equipe e atendimento durante a Missão Livres" 
+                  class="card-expand__image" 
+                />
+              </div>
+            </div>
+          </article>
+
+          <!-- Voluntariado 2: Direita (Kids da Livres Church) -->
+          <article class="timeline-card timeline-card--right" data-animate="fade-left" data-expandable tabindex="0" role="button" aria-expanded="false">
+            <div class="timeline-card__main">
+              <div class="timeline-card__avatar">
+                <img 
+                  src="assets/img/kids-livres.jpg" 
+                  alt="Voluntariado no ministério Kids da Livres Church" 
+                />
+              </div>
+              <div class="timeline-card__body">
+                <span class="timeline-card__tag">Voluntariado Infantil</span>
+                <h4 class="timeline-card__title">Kids — Livres Church</h4>
+                <p class="timeline-card__text">
+                  Atuação voluntária no cuidado, recreação e acompanhamento de crianças no ministério Kids da Livres Church, promovendo um ambiente seguro, lúdico e acolhedor.
+                </p>
+                <span class="card-trigger">
+                  <span class="card-trigger__text">Ver mais detalhes</span>
+                  <i class="ph ph-plus-circle"></i>
+                </span>
+              </div>
+            </div>
+
+            <!-- Conteúdo Extra (Abre ao clicar no card) -->
+            <div class="card-expand">
+              <div class="card-expand__inner">
+                <p class="card-expand__details">
+                  O convívio constante com os pequenos desenvolveu ainda mais minha comunicação infantil, paciência e olhar atento às diferentes fases do desenvolvimento motor e cognitivo, unindo minha paixão pelo cuidado pediátrico com o serviço voluntário.
+                </p>
+                <img 
+                  src="assets/img/kids-livres-detalhe.jpg" 
+                  alt="Atividades com as crianças no Kids da Livres Church" 
+                  class="card-expand__image" 
+                />
+              </div>
+            </div>
+          </article>
+
+          <!-- Voluntariado 3: Esquerda (Doação de Cestas Básicas - CCA da Água Branca) -->
+          <article class="timeline-card timeline-card--left" data-animate="fade-right" data-expandable tabindex="0" role="button" aria-expanded="false">
+            <div class="timeline-card__main">
+              <div class="timeline-card__avatar">
+                <img 
+                  src="assets/img/cca-agua-branca.jpg" 
+                  alt="Ação de doação de cestas básicas no CCA da Água Branca" 
+                />
+              </div>
+              <div class="timeline-card__body">
+                <span class="timeline-card__tag">Iniciativa Pessoal & Solidariedade</span>
+                <h4 class="timeline-card__title">Doação de Cestas Básicas — CCA Água Branca</h4>
+                <p class="timeline-card__text">
+                  Voluntariado pessoal realizado com o apoio da igreja na arrecadação e entrega de cestas básicas para famílias atendidas pelo Centro para Crianças e Adolescentes (CCA) da Água Branca.
+                </p>
+                <span class="card-trigger">
+                  <span class="card-trigger__text">Ver mais detalhes</span>
+                  <i class="ph ph-plus-circle"></i>
+                </span>
+              </div>
+            </div>
+
+            <!-- Conteúdo Extra (Abre ao clicar no card) -->
+            <div class="card-expand">
+              <div class="card-expand__inner">
+                <p class="card-expand__details">
+                  Essa mobilização nasceu do desejo pessoal de apoiar de perto as famílias da comunidade local. Com o suporte da igreja na doação das cestas básicas, organizamos a entrega presencial no CCA da Água Branca, levando alimento, carinho e suporte direto a quem mais precisa.
+                </p>
+                <img 
+                  src="assets/img/cca-agua-branca-detalhe.jpg" 
+                  alt="Entrega das cestas básicas no CCA da Água Branca" 
+                  class="card-expand__image" 
+                />
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 4. RODAPÉ / CONTATO -->
+  <footer class="footer" id="contato">
+    <div class="container footer__container" data-animate="fade-up">
+      <div class="footer__info">
+        <h2 class="footer__title">Vamos conversar?</h2>
+        <p class="footer__subtitle">
+          Aberta a oportunidades de estágio, parcerias acadêmicas, projetos voluntários e trocas na área de Fisioterapia.
+        </p>
+      </div>
+
+      <div class="footer__links">
+        <a href="https://wa.me/5511944745272" target="_blank" rel="noopener noreferrer" class="footer__btn">
+          <i class="ph ph-whatsapp-logo"></i>
+          <span>WhatsApp</span>
+        </a>
+        <a href="mailto:leti0lisoares@gmail.com" class="footer__btn">
+          <i class="ph ph-envelope-simple"></i>
+          <span>E-mail</span>
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="footer__btn">
+          <i class="ph ph-linkedin-logo"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="footer__btn">
+          <i class="ph ph-instagram-logo"></i>
+          <span>Instagram</span>
+        </a>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Letícia Oliveira Soares. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script principal de interações e animações -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
